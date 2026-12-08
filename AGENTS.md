@@ -1,52 +1,7 @@
-# Operator Pages Memory Constitution (AGENTS.md)
+# AGENTS.md
 
-**Last updated:** 2026-12-07  
-**Source of truth for:** Gemini, Grok, Claude, and any other model  
-**Pinned to:** QuantumGuard CONTRACT-v1 (frozen 2026-09-09)
+This file exists for tool compatibility.
 
-## Core Invariants (non-negotiable)
+**Canonical constitution: [MEMORY.md](./MEMORY.md)**
 
-These are taken directly from QuantumGuard CONTRACT-v1 and the Operator Pages stack. Do not weaken them.
-
-1. **Single deterministic verifier.** Exactly one verifier implementation. CLI and HTTP call the identical function.
-2. **Classical Ed25519 only for production claims.** No post-quantum claims. ML-DSA-65 is reserved, not productized.
-3. **Offline / air-gap capable.** No network, DNS, registry, revocation, or wall-clock dependency inside verification.
-4. **Three verdicts only:** `PASS` | `FAIL` | `INDETERMINATE`.
-5. **Verification is a pure function of the evidence bytes.**
-6. **IDENTITY IS EVERYTHING** for any visual or identity work. No fabricated faces or de-aging.
-7. **Append-only history.** Decisions and daily deltas are never rewritten. Supersede with a new record.
-
-## Project Overview
-
-- **Name:** Operator Pages / Operator Evidence Gate (OEG) / QuantumGuard Ecosystem
-- **Objective:** Local-first, deterministic evidence-sealing tools for construction trades and field operators.
-- **Current phase:** Development + early commercialization (open-core + commercial packs)
-- **Commercial model:** One-time or annual Operator Packs; direct fulfillment; no complex funnels initially.
-
-## Architecture
-
-- Core verifier: Go (QuantumGuard) + optional Rust ML-DSA-65 (unwired for product claims)
-- Evidence format: CONTRACT-v1 JSON bundle (Ed25519)
-- Formal: Coq where used
-- UI: React where present
-- Distribution: GitHub open core + Stripe/Gumroad/direct for packs
-
-## Cross-Model Rules
-
-- Paste or attach this file (or the short CONTEXT.md derived from it) at the start of every new model session.
-- Update this file only when an invariant, product boundary, or architectural decision changes.
-- Distinguish facts from proposals. Never invent progress, test results, or status.
-- Daily Delta protocol: at session end, append dated decisions / evidence / blockers / next three actions to the daily context log.
-
-## Bootstrap
-
-```markdown
-Read AGENTS.md (this file).
-Core invariants: classical Ed25519 only, single verifier, offline, three verdicts, IDENTITY IS EVERYTHING.
-Current focus: Seal-family productization + repeatable revenue + this memory system.
-Always update AGENTS.md on architectural or milestone changes.
-Do not claim post-quantum. Do not invent progress.
-```
-
----
-*This file is the cross-model source of truth. It is append-and-update, not rewrite.*
+Read and follow MEMORY.md.
