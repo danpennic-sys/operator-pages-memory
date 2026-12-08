@@ -10,14 +10,15 @@ Classical Ed25519. Single verifier. Offline. Three verdicts only.
 
 | File | Role |
 |------|------|
-| `AGENTS.md` | Constitution (always-loaded source of truth) |
+| `MEMORY.md` | **Canonical constitution** (always-loaded source of truth) |
 | `CONTEXT.md` | Short bootstrap block for new model sessions |
+| `AGENTS.md` | Thin pointer to MEMORY.md (tool compatibility) |
 | `docs/adr/` | Immutable architectural decision records |
 | `daily/` | Append-only daily deltas (OPERATOR PAGES DAILY CONTEXT protocol) |
 
 ## Bootstrap
 
-At the start of any new session (Grok, Claude, Gemini, etc.), paste or attach `CONTEXT.md` or the full `AGENTS.md`.
+At the start of any new session (Grok, Claude, Gemini, etc.), paste or attach `CONTEXT.md` or the full `MEMORY.md`.
 
 ## Sealing note
 
