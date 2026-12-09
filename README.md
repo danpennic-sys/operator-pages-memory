@@ -31,7 +31,9 @@ This repository does not claim a sealed artifact until a verified bundle is pres
 
 ## License
 
-MIT for this repository, except the proprietary header inside `OPERATOR_PAGES_DAILY_CONTEXT.md`, which applies to that file only.
+Not settled in this repository.
+
+No `LICENSE` file is on `main`. An earlier README line said MIT. `OPERATOR_PAGES_DAILY_CONTEXT.md` has a proprietary header. This section does not add a license and does not decide which text controls.
 
 ---
 Operator Pages LLC

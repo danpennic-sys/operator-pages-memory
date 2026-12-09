@@ -95,3 +95,34 @@ Live pointers now name this file as OPERATOR PAGES DAILY CONTEXT. README, AGENTS
 1. Append later deltas only to this file.
 2. Do not edit the entries above.
 3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.
+
+### 2026-12-09 — license claim
+
+**Decision**
+
+README no longer states a MIT exception. No `LICENSE` file is added. The proprietary header in this file stays. Which text controls is not decided.
+
+**Evidence**
+
+- Tree `a417adceac43718173806a93191d9ea7fc5fe4bc` has no `LICENSE` path. `daily/2026-12-07.md` blob `75db0275aec6b9351f4d9f233f9289342976bf03` and `docs/adr/20261207-memory-constitution.md` blob `c666fd2bf7111b94a2f3d4fdc63b61c948aec404` were unchanged at that commit.
+- At that same commit, README said: "MIT for this repository, except the proprietary header inside `OPERATOR_PAGES_DAILY_CONTEXT.md`, which applies to that file only."
+- The repair entry above says "Repository `LICENSE` is still MIT." That sentence is left as written. It is not corrected in place. Inspection found no `LICENSE` file.
+- `SEALING.md` at that commit still told the reader to canonicalize "AGENTS.md + CONTEXT.md + latest daily delta." It now names this file as the working reference and says a `daily/` file is a dated record.
+- The two entries above were not edited.
+
+**Blockers**
+
+- License conflict is open: this file's header says proprietary; no `LICENSE` file is on `main`; an earlier README line said MIT.
+- The repository is public. A header is not access control.
+
+**Not verified**
+
+- The Revision 0.2 Library source was not available. It was not reconstructed.
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+- Whether MEMORY.md items 6 and 7 are clauses of QuantumGuard CONTRACT-v1 was not checked against that contract in this repair. Those lines were not changed.
+
+**Next three actions**
+
+1. Append later deltas only to this file. Do not edit the entries above.
+2. Do not add a `LICENSE` file unless the founder decides the grant.
+3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.

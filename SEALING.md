@@ -4,7 +4,7 @@ QuantumGuard v1 (CONTRACT-v1) **verifies** evidence bundles. It does **not** sig
 
 ## To produce a sealed v0.1 snapshot
 
-1. Canonicalize the memory files you want to seal (e.g., AGENTS.md + CONTEXT.md + latest daily delta).
+1. Canonicalize the memory files you want to seal. The working reference is `OPERATOR_PAGES_DAILY_CONTEXT.md`. A file under `daily/` is a dated record, not the live reference.
 2. Produce a CONTRACT-v1 bundle externally:
    - payload = raw bytes of the canonical snapshot
    - payload_hash = SHA-256 of those bytes
