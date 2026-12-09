@@ -126,3 +126,35 @@ README no longer states a MIT exception. No `LICENSE` file is added. The proprie
 1. Append later deltas only to this file. Do not edit the entries above.
 2. Do not add a `LICENSE` file unless the founder decides the grant.
 3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.
+
+### 2026-12-09 — proprietary LICENSE
+
+**Decision**
+
+The repository grant is closed as proprietary. `LICENSE` at the repo root is the notice: Copyright Operator Pages LLC, dated 2026-12-09, all rights reserved, no license granted without prior written permission from Operator Pages LLC. This is not an open-source grant. The earlier README word "MIT" is not treated as a decision to open the repository.
+
+**Evidence**
+
+- Founder instruction on 2026-12-09: Operator Pages is proprietary/commercial by default. Add that `LICENSE`. Replace the README "not settled" section with a pointer to `LICENSE`. Append this entry. Do not edit earlier entries.
+- Before this commit, `main` at `1803b501079b9ceddb7d7f8f94a3d06ea86eb67c` had no `LICENSE` path.
+- The repository was already public. Public visibility is not a license.
+- README now points at `LICENSE`. A `LICENSE` row was added to the file table.
+- The standing header in this file was not edited. Earlier entries were not edited.
+- `daily/2026-12-07.md` blob `75db0275aec6b9351f4d9f233f9289342976bf03` was not edited.
+
+**Blockers**
+
+- Counsel has not reviewed `LICENSE`. This entry is not legal advice and not a federal-contracting opinion.
+- The repository is public, so this commit publishes the notice. A notice is not access control.
+
+**Not verified**
+
+- No attorney review of `LICENSE`.
+- The Revision 0.2 Library source was not available. It was not reconstructed.
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+
+**Next three actions**
+
+1. Have counsel read `LICENSE` before relying on it with an outside party.
+2. Append later deltas only to this file. Do not edit the entries above.
+3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.

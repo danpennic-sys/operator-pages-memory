@@ -16,6 +16,7 @@ Classical Ed25519. Single verifier. Offline. Three verdicts only.
 | `AGENTS.md` | Thin pointer for tool compatibility |
 | `docs/adr/` | Immutable architectural decision records |
 | `daily/` | Dated records already written. Not the live working name. Do not rewrite them. |
+| `LICENSE` | Proprietary notice. All rights reserved. |
 
 Historical revision labels (`OP-CONTEXT-001 Rev 0.2` and the same class) stay inside dated records only.
 
@@ -31,9 +32,7 @@ This repository does not claim a sealed artifact until a verified bundle is pres
 
 ## License
 
-Not settled in this repository.
-
-No `LICENSE` file is on `main`. An earlier README line said MIT. `OPERATOR_PAGES_DAILY_CONTEXT.md` has a proprietary header. This section does not add a license and does not decide which text controls.
+All rights reserved. See [LICENSE](./LICENSE).
 
 ---
 Operator Pages LLC
