@@ -1,8 +1,9 @@
 # Operator Pages Memory Constitution (MEMORY.md)
 
-**Last updated:** 2026-12-08  
-**Source of truth for:** Gemini, Grok, Claude, and any other model  
+**Last updated:** 2026-12-09  
 **Pinned to:** QuantumGuard CONTRACT-v1 (frozen 2026-09-09)
+
+Invariants live in this file. The sole persistent working reference is OPERATOR PAGES DAILY CONTEXT: `OPERATOR_PAGES_DAILY_CONTEXT.md`. This file does not replace it.
 
 ## Core Invariants (non-negotiable)
 
@@ -33,21 +34,23 @@ These are taken directly from QuantumGuard CONTRACT-v1 and the Operator Pages st
 
 ## Cross-Model Rules
 
-- Paste or attach this file (or the short CONTEXT.md derived from it) at the start of every new model session.
+- Paste or attach `OPERATOR_PAGES_DAILY_CONTEXT.md` and this file (or the short CONTEXT.md) at the start of every new model session.
 - Update this file only when an invariant, product boundary, or architectural decision changes.
 - Distinguish facts from proposals. Never invent progress, test results, or status.
-- Daily Delta protocol: at session end, append dated decisions / evidence / blockers / next three actions to the daily context log.
+- Daily Delta protocol: at session end, append a dated entry to `OPERATOR_PAGES_DAILY_CONTEXT.md`. Sections, in order: Decision, Evidence, Blockers, Not verified, Next three actions. Do not append to `daily/`. Do not rewrite prior entries.
 
 ## Bootstrap
 
 ```markdown
-Read MEMORY.md (this file).
+Read OPERATOR_PAGES_DAILY_CONTEXT.md and MEMORY.md.
+Working reference name: OPERATOR PAGES DAILY CONTEXT.
 Core invariants: classical Ed25519 only, single verifier, offline, three verdicts, IDENTITY IS EVERYTHING.
 Current focus: Seal-family productization + repeatable revenue + this memory system.
 Always update MEMORY.md on architectural or milestone changes.
+Append daily deltas only to OPERATOR_PAGES_DAILY_CONTEXT.md.
 Do not claim post-quantum. Do not invent progress.
 ```
 
 ---
-*This file is the cross-model source of truth. It is append-and-update, not rewrite.*
-*AGENTS.md is a thin pointer to this file for tool compatibility.*
+*Invariants in this file are cross-model. The sole persistent working reference is OPERATOR PAGES DAILY CONTEXT (`OPERATOR_PAGES_DAILY_CONTEXT.md`). It is append-only.*
+*AGENTS.md points here and at that file for tool compatibility.*

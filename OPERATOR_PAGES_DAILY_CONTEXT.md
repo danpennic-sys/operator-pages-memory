@@ -18,7 +18,7 @@ The sole persistent working reference name is **OPERATOR PAGES DAILY CONTEXT**.
 
 Historical revision labels, including `OP-CONTEXT-001 Rev 0.2` and `OPERATOR_PAGES_DAILY_CONTEXT_CONTINUITY Revision 0.2`, remain inside dated records only. They are not the live name. Do not rewrite a dated record to remove a historical label.
 
-After this file is on `main`, its canonical location is:
+Canonical location:
 
 `danpennic-sys/operator-pages-memory/OPERATOR_PAGES_DAILY_CONTEXT.md`
 
@@ -64,4 +64,34 @@ OPERATOR PAGES DAILY CONTEXT is the sole persistent working reference name. This
 
 1. Use this path as the canonical OPERATOR PAGES DAILY CONTEXT.
 2. Append later deltas to this file. Do not edit this entry.
+3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.
+
+### 2026-12-09 — repair
+
+**Decision**
+
+Live pointers now name this file as OPERATOR PAGES DAILY CONTEXT. README, AGENTS.md, MEMORY.md, and CONTEXT.md route here. `daily/` is not the live working reference.
+
+**Evidence**
+
+- Commit `627843de81da621070bdb592c004672cca04015d` added this file.
+- Before this repair, README sent the daily-context protocol to `daily/`, and MEMORY.md said to append to an unnamed daily context log.
+- Standing location line now states the committed path. It no longer says "after this file is on main."
+- The 2026-12-09 entry above was not edited.
+- `daily/2026-12-07.md` and `docs/adr/20261207-memory-constitution.md` were not edited.
+
+**Blockers**
+
+- Repository `LICENSE` is still MIT. This file's proprietary header was not changed.
+- The repository is still public. The header is a rights statement, not access control.
+
+**Not verified**
+
+- The Revision 0.2 Library source was still not available. It was not reconstructed.
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+
+**Next three actions**
+
+1. Append later deltas only to this file.
+2. Do not edit the entries above.
 3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.

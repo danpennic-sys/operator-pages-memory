@@ -1,7 +1,11 @@
 # Operator Pages Session Context
-Last updated: 2026-12-08
+Last updated: 2026-12-09
 
-Read and follow MEMORY.md.
+Working reference: `OPERATOR_PAGES_DAILY_CONTEXT.md`
+Name: OPERATOR PAGES DAILY CONTEXT
+Append deltas there. Do not rewrite prior entries or dated records.
+
+Read and follow MEMORY.md for invariants.
 
 Core invariants:
 - Classical Ed25519 only for production claims (no post-quantum claims)

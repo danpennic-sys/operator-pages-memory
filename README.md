@@ -10,15 +10,18 @@ Classical Ed25519. Single verifier. Offline. Three verdicts only.
 
 | File | Role |
 |------|------|
-| `MEMORY.md` | **Canonical constitution** (always-loaded source of truth) |
+| `OPERATOR_PAGES_DAILY_CONTEXT.md` | **OPERATOR PAGES DAILY CONTEXT** — sole persistent working reference. Append later deltas here. |
+| `MEMORY.md` | Invariants. Not the working reference. |
 | `CONTEXT.md` | Short bootstrap block for new model sessions |
-| `AGENTS.md` | Thin pointer to MEMORY.md (tool compatibility) |
+| `AGENTS.md` | Thin pointer for tool compatibility |
 | `docs/adr/` | Immutable architectural decision records |
-| `daily/` | Append-only daily deltas (OPERATOR PAGES DAILY CONTEXT protocol) |
+| `daily/` | Dated records already written. Not the live working name. Do not rewrite them. |
+
+Historical revision labels (`OP-CONTEXT-001 Rev 0.2` and the same class) stay inside dated records only.
 
 ## Bootstrap
 
-At the start of any new session (Grok, Claude, Gemini, etc.), paste or attach `CONTEXT.md` or the full `MEMORY.md`.
+At the start of any new session (Grok, Claude, Gemini, etc.), read `OPERATOR_PAGES_DAILY_CONTEXT.md` and `CONTEXT.md`.
 
 ## Sealing note
 
@@ -28,7 +31,7 @@ This repository does not claim a sealed artifact until a verified bundle is pres
 
 ## License
 
-MIT.
+MIT for this repository, except the proprietary header inside `OPERATOR_PAGES_DAILY_CONTEXT.md`, which applies to that file only.
 
 ---
 Operator Pages LLC
