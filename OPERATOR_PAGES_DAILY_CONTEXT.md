@@ -158,3 +158,40 @@ The repository grant is closed as proprietary. `LICENSE` at the repo root is the
 1. Have counsel read `LICENSE` before relying on it with an outside party.
 2. Append later deltas only to this file. Do not edit the entries above.
 3. Do not backfill the Revision 0.2 Library source unless that source is produced and inspected.
+
+### 2026-12-10 — report to memory (Dec 9–10 work)
+
+**Decision**
+
+File organization system is APPROVED by founder Dec 10, 2026, and merged to `main`. VaultMax receipt bytes now follow spec 0.2 on private main. Receipt validation draft (RV-001..007) lives only in chain-compaction, not in quantumguard. This entry is the report to memory Dan asked for Dec 10, 2026 ("Send report to memory").
+
+**Evidence**
+
+- File organization: branch `file-organization-2026-12-09` from main `7e43faee`. `FILE-ORGANIZATION.md` `5ba333a1`, `FILE-INDEX.md` `e4c234d5`, both PROPOSED Dec 9. Marked APPROVED Dec 10: `FILE-ORGANIZATION.md` `8f6c8f6a`, `FILE-INDEX.md` `266bad74` (approval lines appended, old PROPOSED lines not rewritten). PR #1 merged, merge commit `c82d73936aa074fea91bf69c70e1b4f8b98c80b4` on main, Dec 10, 2026 09:43 UTC, verified live on main. No existing files renamed or moved. Frozen files labeled in the index only.
+- VaultMax code found Dec 9 at Dan's "Find there code": repo `danpennic-sys/vaultmax`, private, HEAD then `4810b7f1`. Replay spec 0.2 is a proposed template. Receipt writer was a stub. DeepSeek's CV-008 / `internal/replay/completeness.go` / `evt-*` do not exist in the repo tree at that commit.
+- VaultMax patch Dec 10, by Dan on private main, verified live by Muse: HEAD now `4f475e7`, parent `95ba705`, before that `4810b7f1`. Commit `95ba705` aligns receipt bytes with spec 0.2 (UUID v4, sorted-key JSON, stub digest SHA-256 over canonical payload with signature excluded, those bytes stored). Commit `4f475e7` passes `--operator-id` from `OPERATOR_ID`, default `operator-stub`; `TIMEOUT_SEC=300` printed, not applied. Blobs verified live: `vaultmax-receipt.go` `2185e1646909137573ffe89c036fb1628fa07841` (4,967 bytes), `vaultmax_replay_b1.sh` `46d745fa451191665ccf4c6ae93dd1690c4615a1` (1,612 bytes). Muse read the files and commits; Muse did not compile or run them. The pre-push run was against those same two blobs.
+- Receipt validation draft: Dan pasted the RV-001..007 draft into Grok Dec 10. Grok first placed it in `quantumguard/docs/` on branch `docs/receipt-validation-draft`, then said that placement was wrong — CONTRACT-v1 is frozen, receipt work is outside the verifier. Dan chose chain-compaction, then "Only in chain." Verified live: `chain-compaction` branch `docs/receipt-validation-draft` HEAD `67d6b6e1` (Dec 10, 2026 09:29 UTC), file present; `quantumguard` same branch HEAD `9a4fb11e` (09:31 UTC, "docs: remove receipt-validation-draft (belongs in chain-compaction only)"), file absent. No open PRs in either repo. Draft only, nothing run or applied.
+- Launch, Dec 9: 30-Day Launch Tracker, Day 7 of 30, 5 of 25 paid founding members. Forecast 18–21 paid by Day 30, short 4–7, unless follow-up closes or Supply Houses convert. Follow-up drafts written (4 pending demos, 3 sealed samples, Supply Houses outreach), nothing sent.
+- Dan confirmed Dec 9: he is the operator (Daniel Herbert Pennick, solo founder-operator), brand images are generated likenesses of him, not real photos, and he has ADHD. Muse is directed to act as VP and order agents, with Dan remaining founder-operator.
+- Smart PNT core record kept (Node + Operator App first). ARM26BX01 kept separate from Smart PNT, per Dan.
+
+**Blockers**
+
+- Gate001 ADR-20261207 still PROPOSED, pending founder approval, not Accepted.
+- Counsel has not reviewed proprietary `LICENSE`.
+- Launch tracker conflicts unresolved: paid is 5 in header/funnel/cumulative but 2 in channel tables; dates are March 2025 while dashboard says Day 7 active Dec 2026; pipeline rows are marked [Example], not verified real customers.
+- CV-008 is blocked: completeness code has nowhere to run in the VaultMax repo at HEAD `4f475e7`.
+
+**Not verified**
+
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+- No CheckpointSink architecture, contract, or code was read. No CheckpointSink repo was found in `danpennic-sys`.
+- The Revision 0.2 Library source was not available. It was not reconstructed.
+- Z4 dashboard claims (Merkle, RFC 9557, SEC 17a-4) were not independently verified.
+- ARM26BX01 SBIR award status was not proven.
+
+**Next three actions**
+
+1. Have counsel read `LICENSE` before relying on it with an outside party.
+2. Record one real `qg verify` PASS with exact command, commit, output, and verdict.
+3. Reconcile the launch tracker paid-count and date conflicts, and decide where CV-008 completeness lives before applying its draft.
