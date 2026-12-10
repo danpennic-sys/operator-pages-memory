@@ -45,3 +45,7 @@ Date | Path | Status | Notes
 ## Unlabeled / unassigned — where they go
 - Any file with no date/product/status goes to `00-INBOX-UNLABELED/` first.
 - Drive root files, including the three code zips not unpacked, are NOT in this GitHub index. They need a separate Drive index, and explicit founder approval before unpacking.
+
+## Approval — Dec 10, 2026
+2026-12-10 | FILE-ORGANIZATION.md | APPROVED | Founder approval Dec 10, 2026. Status changed from PROPOSED.
+2026-12-10 | FILE-INDEX.md | APPROVED | Founder approval Dec 10, 2026. Status changed from PROPOSED.
