@@ -1,5 +1,5 @@
 # File Organization — Operator Pages
-Date: 2026-12-09. Status: PROPOSED, pending founder approval.
+Date: 2026-12-09. Status: APPROVED by founder, Dec 10, 2026.
 Owner: danpennic-sys. Repo: operator-pages-memory.
 
 ## Problem
@@ -71,5 +71,5 @@ never rewrite old lines:
 `2026-12-09 | quantumguard | qg verify PASS | 05-PROOF/2026-12-09_quantumguard_verify_PASS.txt`
 
 ## Approval
-This file is PROPOSED, not Accepted. Founder approval is required before
-it becomes authority, same as ADR-20261207.
+APPROVED by founder Dec 10, 2026. It is now authority, same standing as
+other approved files in this repo. Previously PROPOSED Dec 9, 2026.
