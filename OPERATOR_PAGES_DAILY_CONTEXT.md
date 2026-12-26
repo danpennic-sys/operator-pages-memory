@@ -195,3 +195,35 @@ File organization system is APPROVED by founder Dec 10, 2026, and merged to `mai
 1. Have counsel read `LICENSE` before relying on it with an outside party.
 2. Record one real `qg verify` PASS with exact command, commit, output, and verdict.
 3. Reconcile the launch tracker paid-count and date conflicts, and decide where CV-008 completeness lives before applying its draft.
+
+### 2026-12-26 — memory lint repair
+
+**Decision**
+
+The pasted lint is not repaired by deleting negations or by closing unread items. Lines that say "not verified" stay. Two GitHub claims in the visible paste were checked and stand. Every other visible item stays open. The truncated "99 more" findings and the reported 381 open items were not in the paste and were not closed.
+
+**Evidence**
+
+- No `memory/topics/` tree, no `memory/2026-12-13.md`, no `memory/2026-12-22.md`, and no `report.json` in the workspace, Google Drive, or `user:danpennic-sys` code search. Drive `MEMORY.md` file id `1zP0sLKwjXsZkHMk5L-R0zZ9SYIdZQivZ` (modified 2026-12-07, 98 lines) is a different file and does not contain the lint lines. This repo's `MEMORY.md` does not contain them either.
+- The two duplicate quotes were not consolidated. Both copies were absent, so there was no line to keep.
+- Operator-seal: default-branch commit search hit `fc086cd3170cf56f6d6c1b6c5297073b49bfe813`, message `Merge pull request #5 from danpennic-sys/refactor/cardstyle-viewmodels`, author date 2026-12-13 22:17 CST (2026-12-14 04:17 UTC). This check does not say that commit is still the tip.
+- snoop-blocker: default-branch commit search `committer-date:>=2026-12-25` returned only `c512dfc824ef3b43cc5cb5041e4e54abddd20b43` and merge `607eae2848ece74b2f07a1c453eddaf047303ba6` (PR #4 `fix/gitleaks-full-history`, committer 2026-12-25 21:41 CST). `stage3.yml` is absent at `refs/heads/main` and present at `refs/heads/experiment/v0.7-file-open`, which resolved to `f3e3df6f5371bdfb23476b081ad5e1e54ca2df96`. Default-branch search for `hash:f3e3df6` returned 0.
+- Price sets, SAM active-through date, GoDaddy, Stripe link state, X posting, and outreach sends were not re-verified.
+- Separate from the lint, and not an edit of the 2026-12-10 entry: CheckpointSink Contract Rev 0.2 interface is FROZEN in Drive file `1AB8-xu8Je4Zuh_wArLfnb3al-j31S97K` (2026-12-26). Second run of `test_checkpoint_sink.py`: 9 tests, 50.403s, OK. Covered SINK-01 through SINK-06, SINK-09, SINK-10, and the id-mismatch case. SINK-07 and SINK-08 were not run. `coqc` was not installed, so `CheckpointSink.v` was not machine-checked. `protocol/vectors/envelope-v1.json` was not opened.
+
+**Blockers**
+
+- The lint's source files are not in this repo. This append cannot edit them.
+- The 381 open items were not recounted. `report.json` was not attached.
+
+**Not verified**
+
+- Whether `fc086cd` or `607eae2` is still the tip of `main`. Both were found by default-branch commit search. No `git rev-parse` of a freshly fetched tip was recorded.
+- SAM.gov date, pricing ladder, GoDaddy, Stripe, X posts, and whether any outreach was sent.
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+
+**Next three actions**
+
+1. Produce `report.json` and the `memory/topics/` tree before any further lint repair.
+2. Do not delete "not verified" lines to clear the linter.
+3. Leave the price sets for the founder. Do not collapse them in memory.
