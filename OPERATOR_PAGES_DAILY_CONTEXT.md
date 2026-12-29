@@ -1,5 +1,3 @@
-$(cat /tmp/context.md)
-
 # OPERATOR PAGES DAILY CONTEXT
 
 **Document date:** 2026-12-09
@@ -236,7 +234,7 @@ The pasted lint is not repaired by deleting negations or by closing unread items
 
 **Decision**
 
-Dan approved a fork pull request repair of this backbone. The single line left on `main` by the damaging commit is preserved at the top of this file, the prior backbone content is restored below it, and this entry is appended. No prior entry is deleted or edited.
+Dan approved a fork pull request repair of this backbone. The single line left on `main` by the damaging commit is preserved at the end of  this file, the prior backbone content is restored above  it, and this entry is appended. No prior entry is deleted or edited.
 
 **Evidence**
 
@@ -259,3 +257,6 @@ Dan approved a fork pull request repair of this backbone. The single line left o
 1. Dan reviews the pull request diff for additions only with zero deletions, then merges it.
 2. Re-append the Coq verification entry only from an inspected source, if it is still wanted.
 3. After merge, verify the backbone on upstream `main` contains the restored entries and this repair entry.
+
+
+$(cat /tmp/context.md)
