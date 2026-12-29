@@ -1,3 +1,5 @@
+$(cat /tmp/context.md)
+
 # OPERATOR PAGES DAILY CONTEXT
 
 **Document date:** 2026-12-09
@@ -227,3 +229,33 @@ The pasted lint is not repaired by deleting negations or by closing unread items
 1. Produce `report.json` and the `memory/topics/` tree before any further lint repair.
 2. Do not delete "not verified" lines to clear the linter.
 3. Leave the price sets for the founder. Do not collapse them in memory.
+
+---
+
+### 2026-12-29 — backbone repair
+
+**Decision**
+
+Dan approved a fork pull request repair of this backbone. The single line left on `main` by the damaging commit is preserved at the top of this file, the prior backbone content is restored below it, and this entry is appended. No prior entry is deleted or edited.
+
+**Evidence**
+
+- Upstream commit `e371918c500add5175bb1a68e0c7c174d976f8a9` ("Append 2026-12-29 Coq verification backbone entry") replaced the 229-line backbone with the single literal line `$(cat /tmp/context.md)`.
+- Its parent, `bd58791eb09422908768b715d02a158871123a1c`, held the 229-line backbone restored in this repair branch, which was created from that parent commit in the fork.
+- The repair is intended to show additions only, with zero deletions, against upstream `main`; that diff must be verified on the pull request before merge.
+
+**Blockers**
+
+- The `muse-operator-pages` account has no write access to `danpennic-sys/operator-pages-memory`, so this repair arrives as a fork pull request for Dan to merge.
+- The intended 2026-12-29 Coq verification entry was in `/tmp/context.md`, which is not in this repository, so its content is not restored here.
+
+**Not verified**
+
+- The Coq verification entry's content and claims were not inspected and are not backfilled.
+- No QuantumGuard `qg verify` run was performed. No seal is claimed.
+
+**Next three actions**
+
+1. Dan reviews the pull request diff for additions only with zero deletions, then merges it.
+2. Re-append the Coq verification entry only from an inspected source, if it is still wanted.
+3. After merge, verify the backbone on upstream `main` contains the restored entries and this repair entry.
